@@ -19,6 +19,7 @@ transparency matters to me, which is why I'm upfront about it here.
 | [ha-battery-soc](https://github.com/Developer-Simon/ha-battery-soc) | Home Assistant integration that estimates the state of charge of LiFePO4 banks from power and voltage sensors you already have. |
 | [ha-energy-node-icons](https://github.com/Developer-Simon/ha-energy-node-icons) | Icon set for Home Assistant with the energy device symbols from the energy-node dashboard. |
 | [finance-mosaix](https://github.com/Developer-Simon/finance-mosaix) | Personal finance app on DuckDB: import transaction sheets, track cash flow and assets in a Streamlit dashboard. |
+| [mailophant](https://github.com/Developer-Simon/mailophant) | Local library for Proton Mail exports and old Outlook `.pst` files: read, search, tag and archive them in one place. |
 | [ugreen-cm762-linux-driver](https://github.com/Developer-Simon/ugreen-cm762-linux-driver) | Patched AIC8800 driver for the UGREEN CM762 USB Wi-Fi adapter on current Linux kernels. |
 
 ## Tools I work with
